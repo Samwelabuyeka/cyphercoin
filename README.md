@@ -26,6 +26,26 @@ contracts/
 | Solidity | ^0.8.24 |
 | Tests | **31 / 31 passing** |
 
+## Live deployment (testnet)
+
+CypherCoin is deployed and functioning on the **Ephemery** public Ethereum
+testnet:
+
+| | |
+|---|---|
+| Contract | `0xa513E6E4b8f2a923D98304ec87F64353C4D5C853` |
+| Network | Ephemery, chainId `39438166` |
+| Deploy tx | `0xa34171cb35a40106f77480c10e86abcb7b050b3b5b22a59c1af0fb7fd5a6b080` |
+| Transfer tx | `0x91e61a1de7f7bd7df389801cfeb0b21441bcfb2080a29dc996eb8e65f00eb4c3` |
+
+Verified by reading the chain back: `name=CypherCoin`, `symbol=CYPR`,
+`decimals=18`, `totalSupply=1e9`, and a real 250,000 CYPR transfer landed with
+supply conserved.
+
+**Read [`DEPLOYMENT.md`](DEPLOYMENT.md) before treating this as an asset.**
+Ephemery wipes itself weekly, and the deployer key is a publicly known dev
+mnemonic — so every token on it is spendable by anyone and has no value.
+
 ## Quick start
 
 ```bash

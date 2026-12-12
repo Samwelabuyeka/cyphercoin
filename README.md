@@ -26,25 +26,27 @@ contracts/
 | Solidity | ^0.8.24 |
 | Tests | **31 / 31 passing** |
 
-## Live deployment (testnet)
+## Live deployment (permanent testnet)
 
-CypherCoin is deployed and functioning on the **Ephemery** public Ethereum
-testnet:
+CypherCoin is deployed, verified, and functioning on **Base Sepolia**
+(chainId `84532`). This chain does not reset:
 
 | | |
 |---|---|
-| Contract | `0xa513E6E4b8f2a923D98304ec87F64353C4D5C853` |
-| Network | Ephemery, chainId `39438166` |
-| Deploy tx | `0xa34171cb35a40106f77480c10e86abcb7b050b3b5b22a59c1af0fb7fd5a6b080` |
-| Transfer tx | `0x91e61a1de7f7bd7df389801cfeb0b21441bcfb2080a29dc996eb8e65f00eb4c3` |
+| Contract | `0xc5b0afd15e92cf9665083a5c12e4d3843723b014` |
+| Network | Base Sepolia, chainId `84532` |
+| Deploy tx | `0x2e80dda7a7850c63e514c436dea903a11b529cc4594dbf9a548aefec4facb3a4` |
+| Source | **verified** — Sourcify `exact_match`, Blockscout `is_verified: true` |
+| Explorer | https://base-sepolia.blockscout.com/address/0xC5b0afd15E92cf9665083A5C12E4d3843723B014 |
 
 Verified by reading the chain back: `name=CypherCoin`, `symbol=CYPR`,
-`decimals=18`, `totalSupply=1e9`, and a real 250,000 CYPR transfer landed with
-supply conserved.
+`decimals=18`, `totalSupply=1e9`, holder balance equal to supply, supply
+conserved. Source verification means anyone can read the contract on the
+explorer and confirm the deployed bytecode matches this repository.
 
 **Read [`DEPLOYMENT.md`](DEPLOYMENT.md) before treating this as an asset.**
-Ephemery wipes itself weekly, and the deployer key is a publicly known dev
-mnemonic — so every token on it is spendable by anyone and has no value.
+It is a testnet token: no exchange lists it, there is no market or price, and
+the supply is held in a platform wallet rather than a key you control.
 
 ## Quick start
 
